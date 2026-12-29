@@ -1,0 +1,1145 @@
+{
+  "profiles": {
+    "default": {
+      "cache": {
+        "epoch": 0,
+        "memoryMaxMb": 50,
+        "negativeCapacity": 32768
+      },
+      "patches": {
+        "bloom.null_bloom": {
+          "enabled": true,
+          "options": {}
+        },
+        "bloom.null_shader_shadows": {
+          "enabled": true,
+          "options": {}
+        },
+        "clutter.null_container_effects": {
+          "enabled": true,
+          "options": {}
+        },
+        "clutter.null_effects": {
+          "enabled": true,
+          "options": {}
+        },
+        "clutter.null_water": {
+          "enabled": true,
+          "options": {}
+        },
+        "entity.thick_champions": {
+          "enabled": false,
+          "options": {}
+        },
+        "entity.thick_wisps": {
+          "enabled": false,
+          "options": {}
+        },
+        "fog.antifog_env": {
+          "enabled": true,
+          "options": {}
+        },
+        "fog.antifog_hlsl": {
+          "enabled": true,
+          "options": {}
+        },
+        "fog.null_delirium": {
+          "enabled": true,
+          "options": {}
+        },
+        "gpu.textureQuality": {
+          "enabled": true,
+          "options": {
+            "cacheMaxMb": 1024,
+            "categoryLevels": {
+              "2d_art": "conservative",
+              "2d_items": "conservative",
+              "minimap": "conservative",
+              "models": "nulled",
+              "particles": "nulled",
+              "tex_characters": "nulled",
+              "tex_environment": "nulled",
+              "tex_interface": "conservative",
+              "tex_items": "conservative",
+              "tex_misc": "nulled",
+              "tex_monsters": "nulled",
+              "tex_pets": "nulled",
+              "tex_procedural": "off",
+              "unknown": "off"
+            },
+            "encoder": "default",
+            "linkTextures": true,
+            "useFileBasedCache": true
+          }
+        },
+        "map.edges_color": {
+          "enabled": false,
+          "options": {
+            "rgba": null
+          }
+        },
+        "map.rare_monsters": {
+          "enabled": false,
+          "options": {}
+        },
+        "map.render_full_map": {
+          "enabled": false,
+          "options": {}
+        },
+        "map.reveal_atlas": {
+          "enabled": false,
+          "options": {}
+        },
+        "map.walkable_color": {
+          "enabled": false,
+          "options": {
+            "rgba": null
+          }
+        },
+        "models.null_all_meshes": {
+          "enabled": true,
+          "options": {}
+        },
+        "models.null_epk_all": {
+          "enabled": true,
+          "options": {}
+        },
+        "particles.null_all": {
+          "enabled": true,
+          "options": {}
+        },
+        "particles.null_aoc_all": {
+          "enabled": true,
+          "options": {}
+        },
+        "particles.null_trails": {
+          "enabled": true,
+          "options": {}
+        },
+        "particles.one_emitter": {
+          "enabled": true,
+          "options": {}
+        },
+        "perf.black_screen": {
+          "enabled": true,
+          "options": {}
+        },
+        "perf.disable_rendering_characters": {
+          "enabled": true,
+          "options": {}
+        },
+        "perf.disable_rendering_monsters": {
+          "enabled": true,
+          "options": {}
+        },
+        "perf.gray_screen": {
+          "enabled": true,
+          "options": {}
+        },
+        "perf.null_environment": {
+          "enabled": true,
+          "options": {}
+        },
+        "perf.null_materials": {
+          "enabled": true,
+          "options": {
+            "flattenShadingParams": true,
+            "forceDarkBaseColor": true
+          }
+        },
+        "perf.null_shadows": {
+          "enabled": true,
+          "options": {}
+        },
+        "perf.shader_blur": {
+          "enabled": true,
+          "options": {}
+        },
+        "perf.shader_dof": {
+          "enabled": true,
+          "options": {}
+        },
+        "perf.shader_gi": {
+          "enabled": true,
+          "options": {}
+        },
+        "perf.shader_specular_occlusion": {
+          "enabled": true,
+          "options": {}
+        },
+        "perf.shader_ssao": {
+          "enabled": true,
+          "options": {}
+        },
+        "perf.shader_ssr": {
+          "enabled": true,
+          "options": {}
+        },
+        "perf.shader_volumetric": {
+          "enabled": true,
+          "options": {}
+        },
+        "sound.mute_animations": {
+          "enabled": true,
+          "options": {}
+        },
+        "sound.null_env_audio": {
+          "enabled": true,
+          "options": {}
+        }
+      },
+      "revision": 1
+    },
+    "win-9uaon": {
+      "cache": {
+        "epoch": 0,
+        "memoryMaxMb": 50,
+        "negativeCapacity": 32768
+      },
+      "patches": {
+        "bloom.null_bloom": {
+          "enabled": true,
+          "options": {}
+        },
+        "bloom.null_shader_shadows": {
+          "enabled": true,
+          "options": {}
+        },
+        "clutter.null_container_effects": {
+          "enabled": true,
+          "options": {}
+        },
+        "clutter.null_effects": {
+          "enabled": true,
+          "options": {}
+        },
+        "clutter.null_water": {
+          "enabled": true,
+          "options": {}
+        },
+        "entity.thick_champions": {
+          "enabled": false,
+          "options": {}
+        },
+        "entity.thick_wisps": {
+          "enabled": false,
+          "options": {}
+        },
+        "fog.antifog_env": {
+          "enabled": true,
+          "options": {}
+        },
+        "fog.antifog_hlsl": {
+          "enabled": true,
+          "options": {}
+        },
+        "fog.null_delirium": {
+          "enabled": true,
+          "options": {}
+        },
+        "gpu.textureQuality": {
+          "enabled": true,
+          "options": {
+            "cacheMaxMb": 1024,
+            "categoryLevels": {
+              "2d_art": "conservative",
+              "2d_items": "conservative",
+              "minimap": "conservative",
+              "models": "nulled",
+              "particles": "nulled",
+              "tex_characters": "nulled",
+              "tex_environment": "nulled",
+              "tex_interface": "conservative",
+              "tex_items": "conservative",
+              "tex_misc": "nulled",
+              "tex_monsters": "nulled",
+              "tex_pets": "nulled",
+              "tex_procedural": "off",
+              "unknown": "off"
+            },
+            "encoder": "default",
+            "linkTextures": true,
+            "useFileBasedCache": true
+          }
+        },
+        "map.edges_color": {
+          "enabled": false,
+          "options": {
+            "rgba": null
+          }
+        },
+        "map.rare_monsters": {
+          "enabled": false,
+          "options": {}
+        },
+        "map.render_full_map": {
+          "enabled": false,
+          "options": {}
+        },
+        "map.reveal_atlas": {
+          "enabled": false,
+          "options": {}
+        },
+        "map.walkable_color": {
+          "enabled": false,
+          "options": {
+            "rgba": null
+          }
+        },
+        "models.null_all_meshes": {
+          "enabled": true,
+          "options": {}
+        },
+        "models.null_epk_all": {
+          "enabled": true,
+          "options": {}
+        },
+        "particles.null_all": {
+          "enabled": true,
+          "options": {}
+        },
+        "particles.null_aoc_all": {
+          "enabled": true,
+          "options": {}
+        },
+        "particles.null_trails": {
+          "enabled": true,
+          "options": {}
+        },
+        "particles.one_emitter": {
+          "enabled": true,
+          "options": {}
+        },
+        "perf.black_screen": {
+          "enabled": true,
+          "options": {}
+        },
+        "perf.disable_rendering_characters": {
+          "enabled": true,
+          "options": {}
+        },
+        "perf.disable_rendering_monsters": {
+          "enabled": true,
+          "options": {}
+        },
+        "perf.gray_screen": {
+          "enabled": true,
+          "options": {}
+        },
+        "perf.null_environment": {
+          "enabled": true,
+          "options": {}
+        },
+        "perf.null_materials": {
+          "enabled": true,
+          "options": {
+            "flattenShadingParams": true,
+            "forceDarkBaseColor": true
+          }
+        },
+        "perf.null_shadows": {
+          "enabled": true,
+          "options": {}
+        },
+        "perf.shader_blur": {
+          "enabled": true,
+          "options": {}
+        },
+        "perf.shader_dof": {
+          "enabled": true,
+          "options": {}
+        },
+        "perf.shader_gi": {
+          "enabled": true,
+          "options": {}
+        },
+        "perf.shader_specular_occlusion": {
+          "enabled": true,
+          "options": {}
+        },
+        "perf.shader_ssao": {
+          "enabled": true,
+          "options": {}
+        },
+        "perf.shader_ssr": {
+          "enabled": true,
+          "options": {}
+        },
+        "perf.shader_volumetric": {
+          "enabled": true,
+          "options": {}
+        },
+        "sound.mute_animations": {
+          "enabled": true,
+          "options": {}
+        },
+        "sound.null_env_audio": {
+          "enabled": true,
+          "options": {}
+        }
+      },
+      "revision": 1
+    },
+    "win-i4b58": {
+      "cache": {
+        "epoch": 0,
+        "memoryMaxMb": 50,
+        "negativeCapacity": 32768
+      },
+      "patches": {
+        "bloom.null_bloom": {
+          "enabled": true,
+          "options": {}
+        },
+        "bloom.null_shader_shadows": {
+          "enabled": true,
+          "options": {}
+        },
+        "clutter.null_container_effects": {
+          "enabled": true,
+          "options": {}
+        },
+        "clutter.null_effects": {
+          "enabled": true,
+          "options": {}
+        },
+        "clutter.null_water": {
+          "enabled": true,
+          "options": {}
+        },
+        "entity.thick_champions": {
+          "enabled": false,
+          "options": {}
+        },
+        "entity.thick_wisps": {
+          "enabled": false,
+          "options": {}
+        },
+        "fog.antifog_env": {
+          "enabled": true,
+          "options": {}
+        },
+        "fog.antifog_hlsl": {
+          "enabled": true,
+          "options": {}
+        },
+        "fog.null_delirium": {
+          "enabled": true,
+          "options": {}
+        },
+        "gpu.textureQuality": {
+          "enabled": true,
+          "options": {
+            "cacheMaxMb": 1024,
+            "categoryLevels": {
+              "2d_art": "conservative",
+              "2d_items": "conservative",
+              "minimap": "conservative",
+              "models": "nulled",
+              "particles": "nulled",
+              "tex_characters": "nulled",
+              "tex_environment": "nulled",
+              "tex_interface": "conservative",
+              "tex_items": "conservative",
+              "tex_misc": "nulled",
+              "tex_monsters": "nulled",
+              "tex_pets": "nulled",
+              "tex_procedural": "off",
+              "unknown": "off"
+            },
+            "encoder": "default",
+            "linkTextures": true,
+            "useFileBasedCache": true
+          }
+        },
+        "map.edges_color": {
+          "enabled": false,
+          "options": {
+            "rgba": null
+          }
+        },
+        "map.rare_monsters": {
+          "enabled": false,
+          "options": {}
+        },
+        "map.render_full_map": {
+          "enabled": false,
+          "options": {}
+        },
+        "map.reveal_atlas": {
+          "enabled": false,
+          "options": {}
+        },
+        "map.walkable_color": {
+          "enabled": false,
+          "options": {
+            "rgba": null
+          }
+        },
+        "models.null_all_meshes": {
+          "enabled": true,
+          "options": {}
+        },
+        "models.null_epk_all": {
+          "enabled": true,
+          "options": {}
+        },
+        "particles.null_all": {
+          "enabled": true,
+          "options": {}
+        },
+        "particles.null_aoc_all": {
+          "enabled": true,
+          "options": {}
+        },
+        "particles.null_trails": {
+          "enabled": true,
+          "options": {}
+        },
+        "particles.one_emitter": {
+          "enabled": true,
+          "options": {}
+        },
+        "perf.black_screen": {
+          "enabled": true,
+          "options": {}
+        },
+        "perf.disable_rendering_characters": {
+          "enabled": true,
+          "options": {}
+        },
+        "perf.disable_rendering_monsters": {
+          "enabled": true,
+          "options": {}
+        },
+        "perf.gray_screen": {
+          "enabled": true,
+          "options": {}
+        },
+        "perf.null_environment": {
+          "enabled": true,
+          "options": {}
+        },
+        "perf.null_materials": {
+          "enabled": true,
+          "options": {
+            "flattenShadingParams": true,
+            "forceDarkBaseColor": true
+          }
+        },
+        "perf.null_shadows": {
+          "enabled": true,
+          "options": {}
+        },
+        "perf.shader_blur": {
+          "enabled": true,
+          "options": {}
+        },
+        "perf.shader_dof": {
+          "enabled": true,
+          "options": {}
+        },
+        "perf.shader_gi": {
+          "enabled": true,
+          "options": {}
+        },
+        "perf.shader_specular_occlusion": {
+          "enabled": true,
+          "options": {}
+        },
+        "perf.shader_ssao": {
+          "enabled": true,
+          "options": {}
+        },
+        "perf.shader_ssr": {
+          "enabled": true,
+          "options": {}
+        },
+        "perf.shader_volumetric": {
+          "enabled": true,
+          "options": {}
+        },
+        "sound.mute_animations": {
+          "enabled": true,
+          "options": {}
+        },
+        "sound.null_env_audio": {
+          "enabled": true,
+          "options": {}
+        }
+      },
+      "revision": 1
+    },
+    "win-izycj": {
+      "cache": {
+        "epoch": 0,
+        "memoryMaxMb": 50,
+        "negativeCapacity": 32768
+      },
+      "patches": {
+        "bloom.null_bloom": {
+          "enabled": true,
+          "options": {}
+        },
+        "bloom.null_shader_shadows": {
+          "enabled": true,
+          "options": {}
+        },
+        "clutter.null_container_effects": {
+          "enabled": true,
+          "options": {}
+        },
+        "clutter.null_effects": {
+          "enabled": true,
+          "options": {}
+        },
+        "clutter.null_water": {
+          "enabled": true,
+          "options": {}
+        },
+        "entity.thick_champions": {
+          "enabled": false,
+          "options": {}
+        },
+        "entity.thick_wisps": {
+          "enabled": false,
+          "options": {}
+        },
+        "fog.antifog_env": {
+          "enabled": true,
+          "options": {}
+        },
+        "fog.antifog_hlsl": {
+          "enabled": true,
+          "options": {}
+        },
+        "fog.null_delirium": {
+          "enabled": true,
+          "options": {}
+        },
+        "gpu.textureQuality": {
+          "enabled": true,
+          "options": {
+            "cacheMaxMb": 1024,
+            "categoryLevels": {
+              "2d_art": "conservative",
+              "2d_items": "conservative",
+              "minimap": "conservative",
+              "models": "nulled",
+              "particles": "nulled",
+              "tex_characters": "nulled",
+              "tex_environment": "nulled",
+              "tex_interface": "conservative",
+              "tex_items": "conservative",
+              "tex_misc": "nulled",
+              "tex_monsters": "nulled",
+              "tex_pets": "nulled",
+              "tex_procedural": "off",
+              "unknown": "off"
+            },
+            "encoder": "default",
+            "linkTextures": true,
+            "useFileBasedCache": true
+          }
+        },
+        "map.edges_color": {
+          "enabled": false,
+          "options": {
+            "rgba": null
+          }
+        },
+        "map.rare_monsters": {
+          "enabled": false,
+          "options": {}
+        },
+        "map.render_full_map": {
+          "enabled": false,
+          "options": {}
+        },
+        "map.reveal_atlas": {
+          "enabled": false,
+          "options": {}
+        },
+        "map.walkable_color": {
+          "enabled": false,
+          "options": {
+            "rgba": null
+          }
+        },
+        "models.null_all_meshes": {
+          "enabled": true,
+          "options": {}
+        },
+        "models.null_epk_all": {
+          "enabled": true,
+          "options": {}
+        },
+        "particles.null_all": {
+          "enabled": true,
+          "options": {}
+        },
+        "particles.null_aoc_all": {
+          "enabled": true,
+          "options": {}
+        },
+        "particles.null_trails": {
+          "enabled": true,
+          "options": {}
+        },
+        "particles.one_emitter": {
+          "enabled": true,
+          "options": {}
+        },
+        "perf.black_screen": {
+          "enabled": true,
+          "options": {}
+        },
+        "perf.disable_rendering_characters": {
+          "enabled": true,
+          "options": {}
+        },
+        "perf.disable_rendering_monsters": {
+          "enabled": true,
+          "options": {}
+        },
+        "perf.gray_screen": {
+          "enabled": true,
+          "options": {}
+        },
+        "perf.null_environment": {
+          "enabled": true,
+          "options": {}
+        },
+        "perf.null_materials": {
+          "enabled": true,
+          "options": {
+            "flattenShadingParams": true,
+            "forceDarkBaseColor": true
+          }
+        },
+        "perf.null_shadows": {
+          "enabled": true,
+          "options": {}
+        },
+        "perf.shader_blur": {
+          "enabled": true,
+          "options": {}
+        },
+        "perf.shader_dof": {
+          "enabled": true,
+          "options": {}
+        },
+        "perf.shader_gi": {
+          "enabled": true,
+          "options": {}
+        },
+        "perf.shader_specular_occlusion": {
+          "enabled": true,
+          "options": {}
+        },
+        "perf.shader_ssao": {
+          "enabled": true,
+          "options": {}
+        },
+        "perf.shader_ssr": {
+          "enabled": true,
+          "options": {}
+        },
+        "perf.shader_volumetric": {
+          "enabled": true,
+          "options": {}
+        },
+        "sound.mute_animations": {
+          "enabled": true,
+          "options": {}
+        },
+        "sound.null_env_audio": {
+          "enabled": true,
+          "options": {}
+        }
+      },
+      "revision": 1
+    },
+    "win-tbq38": {
+      "cache": {
+        "epoch": 0,
+        "memoryMaxMb": 50,
+        "negativeCapacity": 32768
+      },
+      "patches": {
+        "bloom.null_bloom": {
+          "enabled": true,
+          "options": {}
+        },
+        "bloom.null_shader_shadows": {
+          "enabled": true,
+          "options": {}
+        },
+        "clutter.null_container_effects": {
+          "enabled": true,
+          "options": {}
+        },
+        "clutter.null_effects": {
+          "enabled": true,
+          "options": {}
+        },
+        "clutter.null_water": {
+          "enabled": true,
+          "options": {}
+        },
+        "entity.thick_champions": {
+          "enabled": false,
+          "options": {}
+        },
+        "entity.thick_wisps": {
+          "enabled": false,
+          "options": {}
+        },
+        "fog.antifog_env": {
+          "enabled": true,
+          "options": {}
+        },
+        "fog.antifog_hlsl": {
+          "enabled": true,
+          "options": {}
+        },
+        "fog.null_delirium": {
+          "enabled": true,
+          "options": {}
+        },
+        "gpu.textureQuality": {
+          "enabled": true,
+          "options": {
+            "cacheMaxMb": 1024,
+            "categoryLevels": {
+              "2d_art": "conservative",
+              "2d_items": "conservative",
+              "minimap": "conservative",
+              "models": "nulled",
+              "particles": "nulled",
+              "tex_characters": "nulled",
+              "tex_environment": "nulled",
+              "tex_interface": "conservative",
+              "tex_items": "conservative",
+              "tex_misc": "nulled",
+              "tex_monsters": "nulled",
+              "tex_pets": "nulled",
+              "tex_procedural": "off",
+              "unknown": "off"
+            },
+            "encoder": "default",
+            "linkTextures": true,
+            "useFileBasedCache": true
+          }
+        },
+        "map.edges_color": {
+          "enabled": false,
+          "options": {
+            "rgba": null
+          }
+        },
+        "map.rare_monsters": {
+          "enabled": false,
+          "options": {}
+        },
+        "map.render_full_map": {
+          "enabled": false,
+          "options": {}
+        },
+        "map.reveal_atlas": {
+          "enabled": false,
+          "options": {}
+        },
+        "map.walkable_color": {
+          "enabled": false,
+          "options": {
+            "rgba": null
+          }
+        },
+        "models.null_all_meshes": {
+          "enabled": true,
+          "options": {}
+        },
+        "models.null_epk_all": {
+          "enabled": true,
+          "options": {}
+        },
+        "particles.null_all": {
+          "enabled": true,
+          "options": {}
+        },
+        "particles.null_aoc_all": {
+          "enabled": true,
+          "options": {}
+        },
+        "particles.null_trails": {
+          "enabled": true,
+          "options": {}
+        },
+        "particles.one_emitter": {
+          "enabled": true,
+          "options": {}
+        },
+        "perf.black_screen": {
+          "enabled": true,
+          "options": {}
+        },
+        "perf.disable_rendering_characters": {
+          "enabled": true,
+          "options": {}
+        },
+        "perf.disable_rendering_monsters": {
+          "enabled": true,
+          "options": {}
+        },
+        "perf.gray_screen": {
+          "enabled": true,
+          "options": {}
+        },
+        "perf.null_environment": {
+          "enabled": true,
+          "options": {}
+        },
+        "perf.null_materials": {
+          "enabled": true,
+          "options": {
+            "flattenShadingParams": true,
+            "forceDarkBaseColor": true
+          }
+        },
+        "perf.null_shadows": {
+          "enabled": true,
+          "options": {}
+        },
+        "perf.shader_blur": {
+          "enabled": true,
+          "options": {}
+        },
+        "perf.shader_dof": {
+          "enabled": true,
+          "options": {}
+        },
+        "perf.shader_gi": {
+          "enabled": true,
+          "options": {}
+        },
+        "perf.shader_specular_occlusion": {
+          "enabled": true,
+          "options": {}
+        },
+        "perf.shader_ssao": {
+          "enabled": true,
+          "options": {}
+        },
+        "perf.shader_ssr": {
+          "enabled": true,
+          "options": {}
+        },
+        "perf.shader_volumetric": {
+          "enabled": true,
+          "options": {}
+        },
+        "sound.mute_animations": {
+          "enabled": true,
+          "options": {}
+        },
+        "sound.null_env_audio": {
+          "enabled": true,
+          "options": {}
+        }
+      },
+      "revision": 1
+    },
+    "win-wwyx0": {
+      "cache": {
+        "epoch": 0,
+        "memoryMaxMb": 50,
+        "negativeCapacity": 32768
+      },
+      "patches": {
+        "bloom.null_bloom": {
+          "enabled": true,
+          "options": {}
+        },
+        "bloom.null_shader_shadows": {
+          "enabled": true,
+          "options": {}
+        },
+        "clutter.null_container_effects": {
+          "enabled": true,
+          "options": {}
+        },
+        "clutter.null_effects": {
+          "enabled": true,
+          "options": {}
+        },
+        "clutter.null_water": {
+          "enabled": true,
+          "options": {}
+        },
+        "entity.thick_champions": {
+          "enabled": false,
+          "options": {}
+        },
+        "entity.thick_wisps": {
+          "enabled": false,
+          "options": {}
+        },
+        "fog.antifog_env": {
+          "enabled": true,
+          "options": {}
+        },
+        "fog.antifog_hlsl": {
+          "enabled": true,
+          "options": {}
+        },
+        "fog.null_delirium": {
+          "enabled": true,
+          "options": {}
+        },
+        "gpu.textureQuality": {
+          "enabled": true,
+          "options": {
+            "cacheMaxMb": 1024,
+            "categoryLevels": {
+              "2d_art": "conservative",
+              "2d_items": "conservative",
+              "minimap": "conservative",
+              "models": "nulled",
+              "particles": "nulled",
+              "tex_characters": "nulled",
+              "tex_environment": "nulled",
+              "tex_interface": "conservative",
+              "tex_items": "conservative",
+              "tex_misc": "nulled",
+              "tex_monsters": "nulled",
+              "tex_pets": "nulled",
+              "tex_procedural": "off",
+              "unknown": "off"
+            },
+            "encoder": "default",
+            "linkTextures": true,
+            "useFileBasedCache": true
+          }
+        },
+        "map.edges_color": {
+          "enabled": false,
+          "options": {
+            "rgba": null
+          }
+        },
+        "map.rare_monsters": {
+          "enabled": false,
+          "options": {}
+        },
+        "map.render_full_map": {
+          "enabled": false,
+          "options": {}
+        },
+        "map.reveal_atlas": {
+          "enabled": false,
+          "options": {}
+        },
+        "map.walkable_color": {
+          "enabled": false,
+          "options": {
+            "rgba": null
+          }
+        },
+        "models.null_all_meshes": {
+          "enabled": true,
+          "options": {}
+        },
+        "models.null_epk_all": {
+          "enabled": true,
+          "options": {}
+        },
+        "particles.null_all": {
+          "enabled": true,
+          "options": {}
+        },
+        "particles.null_aoc_all": {
+          "enabled": true,
+          "options": {}
+        },
+        "particles.null_trails": {
+          "enabled": true,
+          "options": {}
+        },
+        "particles.one_emitter": {
+          "enabled": true,
+          "options": {}
+        },
+        "perf.black_screen": {
+          "enabled": true,
+          "options": {}
+        },
+        "perf.disable_rendering_characters": {
+          "enabled": true,
+          "options": {}
+        },
+        "perf.disable_rendering_monsters": {
+          "enabled": true,
+          "options": {}
+        },
+        "perf.gray_screen": {
+          "enabled": true,
+          "options": {}
+        },
+        "perf.null_environment": {
+          "enabled": true,
+          "options": {}
+        },
+        "perf.null_materials": {
+          "enabled": true,
+          "options": {
+            "flattenShadingParams": true,
+            "forceDarkBaseColor": true
+          }
+        },
+        "perf.null_shadows": {
+          "enabled": true,
+          "options": {}
+        },
+        "perf.shader_blur": {
+          "enabled": true,
+          "options": {}
+        },
+        "perf.shader_dof": {
+          "enabled": true,
+          "options": {}
+        },
+        "perf.shader_gi": {
+          "enabled": true,
+          "options": {}
+        },
+        "perf.shader_specular_occlusion": {
+          "enabled": true,
+          "options": {}
+        },
+        "perf.shader_ssao": {
+          "enabled": true,
+          "options": {}
+        },
+        "perf.shader_ssr": {
+          "enabled": true,
+          "options": {}
+        },
+        "perf.shader_volumetric": {
+          "enabled": true,
+          "options": {}
+        },
+        "sound.mute_animations": {
+          "enabled": true,
+          "options": {}
+        },
+        "sound.null_env_audio": {
+          "enabled": true,
+          "options": {}
+        }
+      },
+      "revision": 1
+    }
+  },
+  "schemaVersion": 5
+}
